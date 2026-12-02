@@ -1,0 +1,15 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --background-color: #FFF3D6;
+  --primary-color: #1A0089;
+  --additional-color: #FE5E32;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  accent-color: var(--additional-color);
+}
+

@@ -8,12 +8,17 @@ import {Licence} from './components/licence/licence';
 import {DataProtection} from './components/data-protection/data-protection';
 import {Copyright} from './components/copyright/copyright';
 import {Accessibility} from './components/accessibility/accessibility';
+import {Features} from './components/features/features';
+import {Gear} from './components/gear/gear';
+import {Progress} from './components/progress/progress';
 
 export const routes: Routes = [
 
   { path: '', component: Dashboard },
-
+  { path: 'gear', component: Gear },
+  { path: 'progress', component: Progress },
   { path: 'subscription', component: Subscription },
+  { path: 'features', component: Features },
   { path: 'checkout', component: Checkout },
   { path: 'about', component: About },
 

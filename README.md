@@ -1,59 +1,79 @@
 # TrackWebsite
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+A static workshop created as a part of the course "280.A69 Daten- und Informatikrecht" at TU Vienna.
 
-## Development server
+# Angabe
 
-To start a local development server, run:
+Sie sind der Eigentümer eines Start-Ups und vertreiben Software über einen Webshop im Internet.
+Im Rahmen dieser Übung, entwickeln Sie einen Webshop für Ihr Start-Up.
 
-```bash
-ng serve
-```
+**Aufgabe 0 - Vorbereitung**
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+* Definieren Sie das Softwareprodukt (Businessanwendung, Videospiel, …) welches Sie im Internet vertreiben.
+  * Welche Funktionen hat Ihre Anwendung?
+  * Wer ist die Zielgruppe?
+  * …
+* Definieren Sie Ihr Unternehmen:
+  * Unternehmensname
+  * Standort
+  * Anzahl der Mitarbeiter
+  * …
+* Definieren Sie das Geschäftsmodell (z. B. Abo, Einmalverkauf, Freemium)“
 
-## Code scaffolding
+Entwickeln Sie als nächstes einen Webshop, der die folgende Aspekte berücksichtigt:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+**Aufgabe 1 - Barrierefreiheit**
 
-```bash
-ng generate component component-name
-```
+* Die Website ist WCAG 2.2 AA konform.
+* Die Website ist visuell ansprechend und konsistent gestaltet (Farbschema, Typografie, Layout).
+* Die Website enthält eine Barrierefreiheitserklärung.
+* Hilfreiche Tools: WAVE, AXE DevTools, …
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+**Aufgabe 2 - Urheberrecht**
 
-```bash
-ng generate --help
-```
+* Integrieren Sie mehrere Medienarten (z. B. Bilder, Grafiken, Videos, Sounds, Schriftarten, Texte).
+* Dokumentieren Sie die Urheberrechtshinweise und Lizenzen aller verwendeten Medien.
+* Stellen Sie die Verwertungsrechte der Medien sicher, insb. für:
+  * Bilder, Grafiken, etc.
+  * Videos, Animationen etc.
+  * Musik, Soundeffekte, etc.
+  * Schriftarten
+  * Texte
+* Hilfreiche Tools: Wikimedia Commons, …
 
-## Building
+**Aufgabe 3 - Marke**
 
-To build the project run:
+* Designen Sie drei unterschiedliche Markenformen
+  (Wortmarke + Wortbildmarke gelten als redundant und zählen daher nur als eine Markenform.)
+* Erstellen Sie eine „About us“ Seite, die Ihre Marken und deren Bedeutung erklärt.
+* Ordnen Sie Ihre Marken der passenden Nizza-Klassen zu.
+* Stellen Sie sicher, dass Sie kein Markenrecht verletzen. Achten Sie insbesondere auf die
+  * Wortwahl
+  * Bildwahl
+  * Farbwahl
+  * Positionswahl
+  * Formwahl
+  * etc.
+* Hilfreiche Tools: EUIPO eSearch, Madrid Monitor, TMview, seeip…
 
-```bash
-ng build
-```
+**Aufgabe 4 - Lizenz**
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+* Erstellen Sie eine „Lizenz“ Seite
+* Definieren Sie welche Nutzungsrechte durch den Kauf erworben werden
+* Definieren Sie welche Rechte beim Unternehmen verbleiben
+* Formulieren Sie Haftungsbeschränkungen, um Ihre eigene Haftung angemessen zu reduzieren.
 
-## Running unit tests
+**Aufgabe 5 - Datenschutz**
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+* Erstellen Sie eine Datenschutzerklärung.
+* Berücksichtigen Sie typische Webshop-Prozesse (z. B. Kontaktformular, Analyse-Tools, Cookies, auch wenn diese auf Ihrer Seite nur gemockt sind).
 
-```bash
-ng test
-```
+**Aufgabe 6 - Gewerbe**
 
-## Running end-to-end tests
+* Erstellen Sie eine Kontaktseite.
+* Erstellen Sie ein Impressum das den Pflichten gemäß § 24 Mediengesetz bzw. den jeweiligen nationalen Vorschriften entspricht.
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Die Umsetzung kann in einer Programmier-/Skript-/Markup-Sprache Ihrer Wahl erfolgen.
+Ein Backend ist nicht erforderlich. Alle Prozesse dürfen gemockt werden. Eine statische Website ist erlaubt.
+Die Abgabe erfolgt über einen Link, wo der Webshop bis zum Ende des Semester aufgerufen werden kann.
+Hilfreiche Tools: Github Pages, Cloudflare Pages, …

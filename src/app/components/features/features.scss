@@ -1,0 +1,19 @@
+.blocks {
+  display: flex;
+  gap: 20px;
+  align-content: center;
+}
+
+.card {
+  background-color: var(--additional-color);
+  padding: 20px 20px;
+}
+
+.page {
+  background-image: url("/images/main-background.jpg");
+  background-position: center;
+  background-size: cover;
+  min-height: 600px;
+  width: 100%;
+}
+

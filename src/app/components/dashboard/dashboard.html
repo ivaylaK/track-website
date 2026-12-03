@@ -1,1 +1,45 @@
-<p>dashboard works!</p>
+@for (activity of activities; track activity.name) {
+  <div class="activity">
+    <p>
+      @if (activity.type === 'run') {
+        <span class="bi bi-person-walking"></span>
+      } @else {
+        <span class="bi bi-bicycle"></span>
+      }
+      {{ activity.name }} ({{ activity.distance }} km)
+    </p>
+
+    @if (activity.gear) {
+      <span> {{ activity.gear }} </span>
+      <button type="button" (click)="activity.gear = ''"> Change </button>
+    } @else {
+      <select [attr.aria-label]="'Select used gear for activity ' + activity.name"
+              #selectGear (change)="activity.gear = selectGear.value">
+        <option value=""></option>
+        @if (activity.type === 'run') {
+          @for (shoe of shoes; track shoe) {
+            <option [value]="shoe"> {{ shoe }} </option>
+          }
+        } @else {
+          @for (bike of bikes; track bike) {
+            <option [value]="bike"> {{ bike }} </option>
+          }
+        }
+      </select>
+    }
+
+    @if (activity.map) {
+      <div class="map">
+        <iframe [title]="'Map of activity ' + activity.name"
+                [src]="activity.sanitizedUrl">
+
+        </iframe>
+      </div>
+    } @else {
+      <div>
+        <p> <span class="bi bi-map"></span> This activity's map is provided by gpx.studio. Proceeding will connect you to external services that may process your data. For more information visit our <a routerLink="/data-protection">Data protection</a> page.</p>
+        <button type="button" (click)="activity.map=true"> Load external map </button>
+      </div>
+    }
+  </div>
+}

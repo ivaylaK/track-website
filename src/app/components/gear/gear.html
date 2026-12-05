@@ -1,0 +1,65 @@
+<div class="page">
+  <h2>My Gear</h2>
+
+  <h3>Running Shoes</h3>
+  <div class="gear">
+    @for (shoe of shoes; track shoe) {
+
+      <div class="card">
+        <p>{{ shoe.name }}</p>
+        <p>
+          {{ gearUsage(shoe.name).toFixed(0) }} / {{ shoe.limit }} km
+        </p>
+
+        <div class="gear-progress">
+          <progress [value]="gearProgress(shoe.name, shoe.limit)" max="100"></progress>
+          <span> {{ gearProgress(shoe.name, shoe.limit).toFixed(0) }}% </span>
+        </div>
+
+        <p>
+          {{ till(shoe.name, shoe.limit) }}km until retirement
+        </p>
+      </div>
+    }
+  </div>
+
+  <div class="premium-feature">
+    <h3> Shoes Performance Insights </h3>
+    <p> We've analysed your running data, comparing the different shoe pairs you own under similar conditions, across similar runs & distances, and we've discovered: </p>
+    <p class="bi bi-graph-up-arrow"> 11 sec/km increase in your average pace </p>
+
+    <div class="shoe-cards">
+      <div>
+        <p>Adidas Adizero Evo SL</p>
+        <span>5:52</span> min/km
+      </div>
+      <div>
+        <p>Asics Superblast 2</p>
+        <span>6:03</span> min/km
+      </div>
+    </div>
+  </div>
+
+  <h3>Bicycles</h3>
+  <div class="gear">
+    @for (bike of bikes; track bike) {
+
+      <div class="card">
+        <p>{{ bike.name }}</p>
+        <p>
+          {{ gearUsage(bike.name).toFixed(0) }} / {{ bike.limit }} km
+        </p>
+
+        <div class="gear-progress">
+          <progress [value]="gearProgress(bike.name, bike.limit)" max="100"></progress>
+          <span> {{ gearProgress(bike.name, bike.limit).toFixed(0) }}% </span>
+        </div>
+
+        <p>
+          {{ till(bike.name, bike.limit) }}km until next check up
+        </p>
+      </div>
+    }
+  </div>
+
+</div>

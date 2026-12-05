@@ -1,28 +1,36 @@
-<p>Your Progress over Time</p>
-<div class="totals">
-  <p> Total activities: {{ totalActivities }}</p>
-  <p> Running Distance: {{ runningTotalDistance.toFixed(2) }}</p>
-  <p> Cycling Distance: {{ ridingTotalDistance.toFixed(2) }}</p>
-</div>
-
-<div class="toggle">
-  <button type="button" (click)="toggle('run')" [attr.aria-pressed]="selectedType==='run'">
-    Running
-  </button>
-
-  <button type="button" (click)="toggle('ride')" [attr.aria-pressed]="selectedType==='ride'">
-    Cycling
-  </button>
-</div>
-
-<div class="charts">
-  <p> {{ selectedType === 'run' ? 'Running Pace' : 'Cycling Avg Speed' }} </p>
-  <div class="chart">
-    <canvas id="paceChart"></canvas>
+<div class="page">
+  <h2>Your Progress over Time</h2>
+  <div class="totals">
+    <p> Total Activities: {{ totalActivities }}</p>
+    <p> Running Distance: {{ runningTotalDistance.toFixed(2) }}</p>
+    <p> Cycling Distance: {{ ridingTotalDistance.toFixed(2) }}</p>
   </div>
 
-  <p> {{ selectedType === 'run' ? 'Running Distance' : 'Cycling Distance' }} </p>
-  <div class="chart">
-    <canvas id="distanceChart"></canvas>
+  <div class="toggle">
+    <button type="button" (click)="toggle('run')"
+            [attr.aria-pressed]="selectedType==='run'"
+            [class.selected]="selectedType==='run'"
+    >
+      Running
+    </button>
+
+    <button type="button" (click)="toggle('ride')"
+            [attr.aria-pressed]="selectedType==='ride'"
+            [class.selected]="selectedType==='ride'"
+    >
+      Cycling
+    </button>
+  </div>
+
+  <div class="charts">
+    <p> {{ selectedType === 'run' ? 'Running Pace' : 'Cycling Avg Speed' }} </p>
+    <div class="chart">
+      <canvas id="paceChart"></canvas>
+    </div>
+
+    <p> {{ selectedType === 'run' ? 'Running Distance' : 'Cycling Distance' }} </p>
+    <div class="chart">
+      <canvas id="distanceChart"></canvas>
+    </div>
   </div>
 </div>

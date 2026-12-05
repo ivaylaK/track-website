@@ -2,12 +2,15 @@ import {afterNextRender, Component} from '@angular/core';
 import {activities, Activity} from '../../activities';
 import {Chart} from 'chart.js/auto';
 
+Chart.defaults.color = '#1A0089';
+
 @Component({
   imports: [],
   selector: 'app-progress',
   styleUrl: './progress.scss',
   templateUrl: './progress.html',
 })
+
 export class Progress {
 
   activities = activities;
@@ -19,10 +22,9 @@ export class Progress {
         data: {
           labels: [],
           datasets: [{
-            label: this.selectedType === 'run' ? 'Running Pace (min/km)' : 'Cycling Speed (km/h)',
+            label: '',
             data: [],
-            backgroundColor: '#FFF3D6',
-            borderColor: '#1A0089'
+            borderColor: '#FE5E32'
           }]
         },
         options: {
@@ -34,15 +36,7 @@ export class Progress {
                 text: 'Month'
               }
             },
-            y: {
-              title: {
-                display: true,
-                text: this.selectedType === 'run' ? 'Pace (min/km)' : 'Speed (km/h)'
-              },
-              ticks: {
-                callback: val => (this.selectedType === 'run') ? this.averagePace(Number(val)) : Number(val).toFixed(1)
-              }
-            }
+            y: { }
           }
         }
       });
@@ -51,11 +45,10 @@ export class Progress {
         data: {
           labels: [],
           datasets: [{
-            label: this.selectedType === 'run' ? 'Running Distance (km)' : 'Cycling Distance (km)',
+            label: '',
             data: [],
             backgroundColor: '#FE5E32',
             borderRadius: 5,
-            borderColor: '#1A0089'
           }]
         },
         options: {
@@ -120,11 +113,22 @@ export class Progress {
       .sort((x, y) => x.date.localeCompare(y.date));
 
     // line chart
-    this.paceChart.data.labels = selectedActivities.map(activity => activity.date);
+    this.paceChart.data.labels = selectedActivities.map(activity => activity.date.slice(0, 7));
 
+    this.paceChart.data.datasets[0].label = this.selectedType === 'run' ? 'Running Pace (min/km)' : 'Cycling Speed (km/h)'
     this.paceChart.data.datasets[0].data = selectedActivities.map(
       activity => activity.type === 'run' ? activity.duration / activity.distance : this.averageSpeed(activity)
     );
+
+    this.paceChart.options.scales!['y'] = {
+      title: {
+        display: true,
+        text: this.selectedType === 'run' ? 'Pace (min/km)' : 'Speed (km/h)'
+      },
+      ticks: {
+        callback: val => (this.selectedType === 'run') ? this.averagePace(Number(val)) : Number(val).toFixed(1)
+      }
+    };
 
     // bar chart
     const months = new Map<string, number>();
@@ -136,6 +140,8 @@ export class Progress {
 
     const labels = [...months.keys()].sort();
     this.distanceChart.data.labels = labels
+
+    this.distanceChart.data.datasets[0].label = this.selectedType === 'run' ? 'Running Distance (km)' : 'Cycling Distance (km)';
     this.distanceChart.data.datasets[0].data = labels.map(month => months.get(month) ?? 0);
 
     this.paceChart.update();

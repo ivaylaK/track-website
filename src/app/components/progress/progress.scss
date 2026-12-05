@@ -1,0 +1,57 @@
+.page {
+  color: var(--primary-color);
+  margin: 20px 20px;
+  font-size: 18px;
+}
+
+.totals {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.totals p {
+  background-color: white;
+  padding: 20px 20px;
+  width: 300px;
+  font-size: 17px;
+  color: var(--primary-color);
+  border-radius: 10px;
+  border-color: var(--additional-color);
+  border-style: solid;
+  border-width: 2px;
+}
+
+.toggle {
+  display: flex;
+  gap: 10px;
+  margin: 0 0 20px 0;
+}
+
+button {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+  border-radius: 5px;
+  padding: 3px 13px;
+}
+
+button.selected {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+}
+
+.chart {
+  width: 60%;
+  margin: 20px auto 40px auto;
+  padding: 20px 20px;
+  background-color: white;
+  border: solid;
+  border-color: var(--additional-color);
+  border-radius: 3px;
+}
+
+.charts p {
+  text-align: center;
+}

@@ -32,7 +32,7 @@ nav a:link, nav a:visited {
   color: var(--background-color);
 }
 
-nav a:hover, nav a:active {
+nav a:hover, nav a.selected {
   color: var(--additional-color);
 }
 

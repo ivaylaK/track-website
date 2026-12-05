@@ -1,0 +1,45 @@
+.marken {
+  display: grid;
+  grid-template-columns: auto;
+  gap: 20px;
+  color: var(--primary-color);
+  padding: 0 20px 10px 20px;
+}
+
+.mark-text {
+  color: var(--primary-color);
+  text-align: justify;
+  padding: 0 20px;
+}
+
+.mark-text p {
+  font-size: 18px;
+}
+
+.mark {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.word {
+  font-family: 'GeistMono', monospace;
+  font-size: 50px;
+  text-align: center;
+}
+
+img, video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.subpage  {
+  padding: 20px 20px;
+}
+
+.subpage p {
+  font-size: 18px;
+  text-align: justify;
+}

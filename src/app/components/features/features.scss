@@ -1,19 +1,72 @@
-.blocks {
-  display: flex;
-  gap: 20px;
+.page {
+  display: block;
   align-content: center;
+}
+
+.blocks {
+  margin: 50px;
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.text {
+  color: var(--background-color);
+  text-align: center;
+}
+
+.text p {
+  font-size: 20px;
 }
 
 .card {
   background-color: var(--additional-color);
   padding: 20px 20px;
+  width: 300px;
+  font-size: 17px;
+  color: var(--primary-color);
+}
+
+.bi {
+  font-size: 30px;
+  margin: 0 0 20px 0;
 }
 
 .page {
-  background-image: url("/images/main-background.jpg");
+  background-image:
+    linear-gradient(
+          rgba(0,0,0,0.6),
+          rgba(0,0,0,0.6)
+    ),
+    url("/images/main-background.jpg");
   background-position: center;
   background-size: cover;
   min-height: 600px;
   width: 100%;
+}
+
+.feature {
+  margin: 0 0 50px 0;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  padding: 5px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+}
+
+a {
+  text-decoration: none;
+}
+
+button:hover {
+  background-color: var(--primary-color);
+  color: var(--background-color);
 }
 

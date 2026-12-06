@@ -22,9 +22,19 @@ iframe {
 
 a {
   text-decoration: none;
+  color: var(--primary-color);
+  font-style: italic;
 }
 
 .gear {
   display: flex;
   align-items: center;
+  gap: 20px;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  border-radius: 5px;
+  padding: 3px 13px;
 }

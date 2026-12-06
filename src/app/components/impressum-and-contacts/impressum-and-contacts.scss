@@ -1,3 +1,31 @@
-h3, .subpage  {
-  padding: 20px 20px 0 20px;
+.page {
+  margin: 20px;
+  font-size: 18px;
+}
+
+.subpage {
+  margin: 20px 0;
+}
+
+bi {
+  font-size: 20px;
+}
+
+span {
+  color: var(--additional-color);
+  text-decoration: underline;
+}
+
+.tab {
+  padding: 0 40px;
+}
+
+.subpage div {
+  border-color: var(--primary-color);
+  border-bottom-style: solid;
+  border-width: 1px;
+}
+
+.subpage:last-child div {
+  border-width: 0;
 }

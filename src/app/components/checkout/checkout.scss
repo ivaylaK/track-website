@@ -1,0 +1,66 @@
+.page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: var(--primary-color);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--additional-color);
+  border-radius: 10px;
+  background-color: white;
+}
+
+h4 {
+  margin-top: 20px;
+}
+
+label {
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 10px 0;
+  font-size: 18px;
+}
+
+.euros {
+  font-weight: bold;
+  text-align: right;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: var(--additional-color);
+}

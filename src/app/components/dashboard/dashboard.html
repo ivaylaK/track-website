@@ -10,8 +10,10 @@
     </p>
 
     @if (activity.gear) {
-      <span> {{ activity.gear }} </span>
-      <button type="button" (click)="activity.gear = ''"> Change </button>
+      <div class="gear">
+        <span> {{ activity.gear }} </span>
+        <span><button type="button" (click)="activity.gear = ''"> Change </button></span>
+      </div>
     } @else {
       <select [attr.aria-label]="'Select used gear for activity ' + activity.name"
               #selectGear (change)="activity.gear = selectGear.value">

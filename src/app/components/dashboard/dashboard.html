@@ -18,11 +18,11 @@
         <option value=""></option>
         @if (activity.type === 'run') {
           @for (shoe of shoes; track shoe) {
-            <option [value]="shoe"> {{ shoe }} </option>
+            <option [value]="shoe.name"> {{ shoe.name }} </option>
           }
         } @else {
           @for (bike of bikes; track bike) {
-            <option [value]="bike"> {{ bike }} </option>
+            <option [value]="bike.name"> {{ bike.name }} </option>
           }
         }
       </select>

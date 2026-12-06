@@ -1,0 +1,20 @@
+.page {
+  margin: 20px;
+  font-size: 18px;
+}
+
+.subpage {
+  margin: 20px 0;
+}
+
+.subpage div {
+  border-color: var(--primary-color);
+  border-bottom-style: solid;
+  border-width: 1px;
+  padding-bottom: 20px;
+  text-align: justify;
+}
+
+.subpage:last-child div {
+  border-width: 0;
+}
